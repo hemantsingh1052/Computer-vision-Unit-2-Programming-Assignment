@@ -1,5 +1,5 @@
-Name-Adarsh Pandey
-Roll.no-2402309007
+Name-Hemant Singh
+Roll.no-2402309050
 Section-A
 Chosen project-Face Detection and Counting
 Aim-Detect frontal faces, draw green bounding boxes and print the number of detected faces. Detection locates faces; it does not recognize identities.
